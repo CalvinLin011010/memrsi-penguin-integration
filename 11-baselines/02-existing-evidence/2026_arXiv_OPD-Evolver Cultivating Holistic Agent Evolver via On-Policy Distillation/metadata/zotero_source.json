@@ -1,0 +1,35 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-10-09T14:52:56",
+  "identifier": "SEU37BAW",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "SEU37BAW",
+  "attachmentKey": "7Y9ZKREK",
+  "attachmentId": 7471,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\7Y9ZKREK",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\7471",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_OPD-Evolver Cultivating Holistic Agent Evolver via On-Policy Distillation",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_OPD-Evolver Cultivating Holistic Agent Evolver via On-Policy Distillation\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_OPD-Evolver Cultivating Holistic Agent Evolver via On-Policy Distillation\\opd-evolver-2606.17628.pdf",
+  "title": "OPD-Evolver: Cultivating Holistic Agent Evolver via On-Policy Distillation",
+  "year": "2026",
+  "venue": null,
+  "venueShort": "arXiv",
+  "doi": null,
+  "authors": [],
+  "zoteroCollections": [],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_OPD-Evolver Cultivating Holistic Agent Evolver via On-Policy Distillation\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_OPD-Evolver Cultivating Holistic Agent Evolver via On-Policy Distillation\\metadata\\mineru\\full.md",
+    "image_count": 30
+  },
+  "cleanup": [
+    {
+      "path": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\03-未分类\\unknown-year_unknown-venue_opd-evolver-2606.17628.pdf",
+      "status": "deleted",
+      "reason": "same Zotero item and only generated fetcher artifacts"
+    }
+  ]
+}

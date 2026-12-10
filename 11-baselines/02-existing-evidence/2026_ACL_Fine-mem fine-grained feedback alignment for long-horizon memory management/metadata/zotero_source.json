@@ -1,0 +1,46 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-09-20T09:35:55",
+  "identifier": "KRTWXYQJ",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "EWE8W2TA",
+  "attachmentKey": "KRTWXYQJ",
+  "attachmentId": 7293,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\KRTWXYQJ",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\7293",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_Fine-mem fine-grained feedback alignment for long-horizon memory management",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_Fine-mem fine-grained feedback alignment for long-horizon memory management\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_Fine-mem fine-grained feedback alignment for long-horizon memory management\\Ma 等 - 2026 - Fine-mem fine-grained feedback alignment for long-horizon memory management.pdf",
+  "title": "Fine-mem: fine-grained feedback alignment for long-horizon memory management",
+  "year": "2026",
+  "venue": "ACL 2026",
+  "venueShort": "ACL",
+  "doi": "10.18653/v1/2026.acl-long.900",
+  "authors": [
+    "Weitao Ma",
+    "Xiaocheng Feng",
+    "Lei Huang",
+    "Xiachong Feng",
+    "Zhanyu Ma",
+    "Jun Xu",
+    "Jiuchong Gao",
+    "Jinghua Hao",
+    "Renqing He",
+    "Bing Qin",
+    "Maria Liakata",
+    "Viviane P. Moreira",
+    "Jiajun Zhang",
+    "David Jurgens"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_Fine-mem fine-grained feedback alignment for long-horizon memory management\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ACL_Fine-mem fine-grained feedback alignment for long-horizon memory management\\metadata\\mineru\\full.md",
+    "image_count": 37
+  },
+  "cleanup": []
+}

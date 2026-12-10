@@ -1,0 +1,59 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-12-10T17:33:17",
+  "identifier": "9W3ZEWC5",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "GGRRUZXH",
+  "attachmentKey": "9W3ZEWC5",
+  "attachmentId": 8622,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\9W3ZEWC5",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\8622",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_MemRSI learning self-improving memory agents via recursive policy-harness evolution",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_MemRSI learning self-improving memory agents via recursive policy-harness evolution\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_MemRSI learning self-improving memory agents via recursive policy-harness evolution\\2611.36706.pdf",
+  "title": "MemRSI: learning self-improving memory agents via recursive policy-harness evolution",
+  "year": "2026",
+  "venue": "",
+  "venueShort": "arXiv",
+  "doi": "10.48550/arXiv.2611.36706",
+  "authors": [
+    "Litong Liu",
+    "Tianxin Wei",
+    "Yuanchen Bei",
+    "Sikai Cheng",
+    "Xuying Ning",
+    "Zihao Li",
+    "Zhining Liu",
+    "Jiaru Zou",
+    "Haonan Wang",
+    "Zhenrui Yue",
+    "Dongqi Fu",
+    "Jianhui Sun",
+    "Haixu Ma",
+    "Yao Zhang",
+    "Qifei Wang",
+    "Ruiyi Li",
+    "Serena Li",
+    "Xiangjun Fan",
+    "Bo Peng",
+    "Weiwei Li",
+    "Lizhu Zhang"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_MemRSI learning self-improving memory agents via recursive policy-harness evolution\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_arXiv_MemRSI learning self-improving memory agents via recursive policy-harness evolution\\metadata\\mineru\\full.md",
+    "image_count": 42
+  },
+  "cleanup": [
+    {
+      "path": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_unknown-venue_MemRSI learning self-improving memory agents via recursive policy-harness evolution",
+      "status": "skipped",
+      "reason": "unexpected top-level artifact: 2026_unknown-venue_MemRSI（基于标题自动提取）_MemRSI learning self-improving memory agents via recursive policy-harness evolution.md"
+    }
+  ]
+}

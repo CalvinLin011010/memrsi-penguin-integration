@@ -1,0 +1,44 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-10-08T14:20:23",
+  "identifier": "CD6PPXTG",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "CD6PPXTG",
+  "attachmentKey": "25B98V3M",
+  "attachmentId": 7451,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\25B98V3M",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\7451",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_LightMem Lightweight and Efficient Memory-Augmented Generation",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_LightMem Lightweight and Efficient Memory-Augmented Generation\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_LightMem Lightweight and Efficient Memory-Augmented Generation\\lightmem-2510.18866.pdf",
+  "title": "LightMem: Lightweight and Efficient Memory-Augmented Generation",
+  "year": "2026",
+  "venue": "",
+  "venueShort": "ICLR",
+  "doi": "10.48550/arXiv.2510.18866",
+  "authors": [
+    "Jizhan Fang",
+    "Xinle Deng",
+    "Haoming Xu",
+    "Ziyan Jiang",
+    "Yuqi Tang",
+    "Ziwen Xu",
+    "Shumin Deng",
+    "Yunzhi Yao",
+    "Mengru Wang",
+    "Shuofei Qiao",
+    "Huajun Chen",
+    "Ningyu Zhang"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_LightMem Lightweight and Efficient Memory-Augmented Generation\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_LightMem Lightweight and Efficient Memory-Augmented Generation\\metadata\\mineru\\full.md",
+    "image_count": 21
+  },
+  "cleanup": []
+}

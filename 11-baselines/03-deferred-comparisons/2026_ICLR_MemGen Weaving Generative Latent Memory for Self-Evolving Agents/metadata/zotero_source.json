@@ -1,0 +1,35 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-12-10T17:45:58",
+  "identifier": "VFE55C4W",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "VFE55C4W",
+  "attachmentKey": "5J6AAKWL",
+  "attachmentId": 8598,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\5J6AAKWL",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\8598",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_MemGen Weaving Generative Latent Memory for Self-Evolving Agents",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_MemGen Weaving Generative Latent Memory for Self-Evolving Agents\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_MemGen Weaving Generative Latent Memory for Self-Evolving Agents\\2509.24704.pdf",
+  "title": "MemGen: Weaving Generative Latent Memory for Self-Evolving Agents",
+  "year": "2026",
+  "venue": "International Conference on Learning Representations",
+  "venueShort": "ICLR",
+  "doi": "10.48550/arXiv.2509.24704",
+  "authors": [
+    "Guibin Zhang",
+    "Muxin Fu",
+    "Shuicheng Yan"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_MemGen Weaving Generative Latent Memory for Self-Evolving Agents\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICLR_MemGen Weaving Generative Latent Memory for Self-Evolving Agents\\metadata\\mineru\\full.md",
+    "image_count": 52
+  },
+  "cleanup": []
+}

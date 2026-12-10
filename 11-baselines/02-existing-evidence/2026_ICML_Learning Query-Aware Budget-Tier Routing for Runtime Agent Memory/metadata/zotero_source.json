@@ -1,0 +1,49 @@
+{
+  "kind": "paper-daily/zotero-mineru-sync",
+  "syncedAt": "2026-10-19T13:10:25",
+  "identifier": "RCS5MV4B",
+  "zoteroDir": "C:\\Users\\Calvin\\Zotero",
+  "parentItemKey": "87VSVGK4",
+  "attachmentKey": "RCS5MV4B",
+  "attachmentId": 7570,
+  "storageDir": "C:\\Users\\Calvin\\Zotero\\storage\\RCS5MV4B",
+  "mineruCacheDir": "C:\\Users\\Calvin\\Zotero\\llm-for-zotero-mineru\\7570",
+  "paperDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICML_Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory",
+  "metadataDir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICML_Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory\\metadata",
+  "pdfPath": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICML_Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory\\budgetmem-2602.06025.pdf",
+  "title": "Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory",
+  "year": "2026",
+  "venue": "",
+  "venueShort": "ICML",
+  "doi": "10.48550/arXiv.2602.06025",
+  "authors": [
+    "Haozhen Zhang",
+    "Haodong Yue",
+    "Tao Feng",
+    "Quanyu Long",
+    "Jianzhu Bao",
+    "Bowen Jin",
+    "Weizhi Zhang",
+    "Xiao Li",
+    "Jiaxuan You",
+    "Chengwei Qin",
+    "Wenya Wang"
+  ],
+  "zoteroCollections": [
+    "3.4 方向：LLM -> 3.4.1 Agentic RL -> Agentic RL"
+  ],
+  "primaryCategory": "Agentic RL",
+  "classificationPolicy": "physical folder uses one primary category; multi-collection Zotero paths are stored as metadata/tags",
+  "mineru": {
+    "mineru_dir": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICML_Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory\\metadata\\mineru",
+    "full_md": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_ICML_Learning Query-Aware Budget-Tier Routing for Runtime Agent Memory\\metadata\\mineru\\full.md",
+    "image_count": 32
+  },
+  "cleanup": [
+    {
+      "path": "C:\\Users\\Calvin\\Documents\\Obsidian_Note\\paper-daily\\Agentic RL\\2026_unknown-venue_Learning query-aware budget-tier routing for runtime agent memory",
+      "status": "skipped",
+      "reason": "unexpected top-level artifact: LLM-for-Zotero-MinerU-cache-RCS5MV4B.zip"
+    }
+  ]
+}
