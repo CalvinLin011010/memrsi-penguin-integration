@@ -78,7 +78,7 @@ status: "analyzed"
 
 Core 支持 APPEND、REPLACE、REWRITE；Episodic 支持 ADD、UPDATE、MERGE；Semantic 支持 ADD、UPDATE、SKIP；Procedural 支持 ADD、UPDATE。对事件和事实的 UPDATE 会新建带时间戳、指向旧条目的记录，而不是直接覆盖旧值。MERGE 则把相关事件概括成跨时间段的结论，同时保留原始事件作为依据。后三类进入向量库，按语义相似度检索；Core 常驻上下文。
 
-![[fig/architecture.jpg|800]]
+![MemBuilder 图 2：四类记忆的构建与检索](fig/architecture.jpg)
 
 图 2 展示四类记忆在构建阶段分别处理、答题阶段按需检索的结构。图像已复制到论文目录的短路径 fig/architecture.jpg，不依赖 MinerU 的长哈希路径。
 
@@ -92,7 +92,7 @@ Core 支持 APPEND、REPLACE、REWRITE；Episodic 支持 ADD、UPDATE、MERGE；
 
 简写成机制关系：会话奖励 = QA 正确率 × 格式有效指示 × 长度正则项；类型权重则根据该类型被检索的次数决定。这里的“归因”是检索频率代理，不是严格的因果贡献估计。
 
-![[fig/adrpo.jpg|800]]
+![MemBuilder 图 3：ADRPO 训练流程](fig/adrpo.jpg)
 
 图 3 是 ADRPO 流程。SFT 示范、合成问题与 QA 判分共同构成训练管线，类型权重作用在各记忆输出对应的策略梯度上。
 
@@ -122,7 +122,7 @@ Core 支持 APPEND、REPLACE、REWRITE；Episodic 支持 ADD、UPDATE、MERGE；
 | 奖励密度降至每 8 个会话奖励 1 次 | 80.92%，低于 SFT 的 81.74% | 更稀疏的奖励在该消融设定下不如只做 SFT |
 | 按问题类型拆分 | MultiHop 77.88%，Temporal 71.71% | 相对 Memory-R1 分别高 24.87 和 20.16 个百分点 |
 
-![[fig/results.jpg|800]]
+![MemBuilder 表 1：主要实验结果](fig/results.jpg)
 
 图为论文主结果表。数值来自正文 Table 1；比较不同数据集时应保留各自数据构造和评价口径。
 

@@ -56,7 +56,7 @@ BudgetMem 在查询到来后，从原始历史中提取当前问题需要的记�
 
 运行时流水线依次为：过滤检索块 → 并行提取实体关系、时间线索、主题线索 → 汇总成记忆。过滤输出 $\tilde{\mathcal C}_q$，并行模块输出 $e,t,p$，最后 $m=\mathcal M_{\mathrm{sum}}(q,e,t,p)$。每个模块都遵守同一输入输出接口，各有 LOW/MID/HIGH 档位；结构不随预算变化。[式 (3)–(6) 与图 1，PDF 第 4 页](zotero://open-pdf/library/items/RCS5MV4B?page=4)。
 
-![[figures/fig-01.jpg|800]]
+![BudgetMem 运行时记忆处理流程](figures/fig-01.jpg)
 
 三个档位有三种实现轴，论文分别实验，而非把三轴同时叠加：
 
@@ -113,15 +113,15 @@ $r_{\mathrm{task}}\in[0,1]$ 来自答案 F1 或 LLM Judge；LLM 档位的成本�
 
 图 2 在 LoCoMo 上改变 $\lambda$：IMP 和 CAP 覆盖较宽的成本范围，IMP 在中等预算下较快改善 Judge，CAP 在高预算端达到更高质量；REA 的成本更集中，适合在较窄区间微调质量。这是图中的经验趋势，非三个策略在所有预算下的固定排序。[第 6.2 节与图 2，PDF 第 7 页](zotero://open-pdf/library/items/RCS5MV4B?page=7)。
 
-![[figures/fig-02.jpg|800]]
+![BudgetMem 在不同预算下的成本与质量](figures/fig-02.jpg)
 
 去掉奖励尺度对齐后，在 CAP、LoCoMo、$\lambda=0.3$ 的消融中，路由器倾向多数模块选 LOW，Judge 降至图中最低区间；保留对齐后档位使用更有层次。图 3 主要给曲线和档位分布，正文未提供可直接引用的精确 Judge 降幅。[第 6.3 节与图 3，PDF 第 8 页](zotero://open-pdf/library/items/RCS5MV4B?page=8)。
 
-![[figures/fig-03.jpg|700]]
+![BudgetMem 奖励尺度对齐消融的成本曲线](figures/fig-03.jpg)
 
 上图是成本；对应的 Judge 曲线如下，两幅共同构成原文图 3。
 
-![[figures/fig-04.jpg|700]]
+![BudgetMem 奖励尺度对齐消融的 Judge 评分曲线](figures/fig-04.jpg)
 
 作者还发现：随着 $\lambda$ 提高，LongMemEval 上 CAP 的各模块更多选择 LOW；检索块数从少到多会增加成本，但质量并非单调上升，在其 LoCoMo 设置中 5 块是较好的平衡点。后者说明预算路由之前的检索召回和噪声仍会约束最终质量。[第 6.4 节，PDF 第 8 页](zotero://open-pdf/library/items/RCS5MV4B?page=8)。
 

@@ -68,7 +68,7 @@ status: "精读完成-含原文数字待核验项"
 - **总体思路**：原始对话 → 轻量token压缩 → 感觉记忆缓存 → 主题边界判定 → 短期主题缓存 → LLM摘要/提取 → 带时间戳的长期记忆追加 → 离线候选队列 → 并行合并或修订。收到问题后，用相同检索策略取记忆，再调用回答模型。
 - **为什么用这种方法**：删除冗余可以减小摘要输入；让语义相近的turn一起处理可以减少调用，同时防止不同主题被混写；在线只追加信息，可以先保留证据，把昂贵、可能出错的冲突处理留给离线阶段。
 
-![[./images/lightmem_fig01.jpg|800]]
+![LightMem 图 2：记忆处理流程](./images/lightmem_fig01.jpg)
 
 > 原论文Figure 2，[PDF第4页](zotero://open-pdf/library/items/25B98V3M?page=4)。a为压缩与主题边界检测，b为主题片段的批量记忆构建，c为带时间约束的候选更新队列和离线并行更新。图中的三层是系统处理阶段，不应理解为经过训练的三种神经记忆。
 
@@ -181,7 +181,7 @@ $$
 
 > “For a fair comparison, all efficiency metrics for LightMem in the following analysis refer to the combined online and offline costs.” — §5.2，[PDF第6页](zotero://open-pdf/library/items/25B98V3M?page=6)
 
-![[./images/lightmem_table02.jpg|800]]
+![LightMem 表 2：在线与离线更新结果](./images/lightmem_table02.jpg)
 
 > 原论文Table 2，[PDF第7页](zotero://open-pdf/library/items/25B98V3M?page=7)。可直接检查online/OP-update分行及GLM结果。表中Qwen的70.20确实可见，不是MinerU把73.20识别错了。
 
@@ -208,7 +208,7 @@ GPT LightMem比A-MEM高8.83个百分点，tokens减少约13.49倍，调用减少
 
 ### 主要发现3：主题分段有助于准确率；图中的下降标注是相对百分比
 
-![[./images/lightmem_fig02.jpg|800]]
+![LightMem 图 3：主题分段消融](./images/lightmem_fig02.jpg)
 
 > 原论文Figure 3，[PDF第9页](zotero://open-pdf/library/items/25B98V3M?page=9)。a为压缩后直接上下文问答，b为分段比较，c1/c2为分段消融。保留各面板的评测对象，不把a当作完整记忆系统性能。
 

@@ -116,22 +116,22 @@ $$
 
 在这四个任务中，MemGen GRPO 相对同一基座的 Vanilla 均提高。与 GRPO 对照相比，MemGen GRPO 在这四项也更高；但不能据此外推到所有九个数据集、全部训练方案或所有 Agent 任务。Figure 1/Table 1 原文给出完整比较矩阵。[原文 Table 1，第 8 页](zotero://open-pdf/library/items/5J6AAKWL?page=8)
 
-![[fig/memgen-table1-main-results.jpg|1000]]
+![MemGen 表 1：主要实验结果](fig/memgen-table1-main-results.jpg)
 
 ### 机制消融与迁移
 
 1. **触发器消融**：在 Qwen2.5-1.5B 的 GPQA、KodCode、TriviaQA 测试中，训练 trigger 的结果分别为 18.28%、58.16%、65.02%；在所有分隔符都触发时为 17.34%、56.20%、64.15%；随机触发的表现更低且随触发概率变化。结果支持“选择触发时机有用”，但这只是三项任务上的消融。[原文 Table 5，PDF 第 22 页](zotero://open-pdf/library/items/5J6AAKWL?page=22)
 
-![[fig/memgen-table5-trigger-ablation.jpg|900]]
+![MemGen 表 5：记忆触发器消融](fig/memgen-table5-trigger-ablation.jpg)
 
 2. **跨域结果**：作者报告在 KodCode 上训练后，MATH 准确率由 36.6% 升至 54.2%；另加入 ScienceWorld、FEVER 作为域外任务。跨域能力是特定训练/测试任务组合的结果，不意味着任意域均能无损迁移。[§5.2，第 8 页](zotero://open-pdf/library/items/5J6AAKWL?page=8)
 3. **连续学习**：在 Qwen2.5-1.5B-Instruct 上顺序训练 AQuA、GPQA、GSM8K、KodCode。KodCode 训练后，MemGen 在 AQuA 保留 40.34%，SFT 为 28.61%，ExpeL 为 27.14%。这支持该协议中的保持能力，但覆盖的是四个数据集和一个较小基座。[原文 Table 4、Appendix D.1，PDF 第 21 页](zotero://open-pdf/library/items/5J6AAKWL?page=21)
 
-![[fig/memgen-table4-continual.jpg|1000]]
+![MemGen 表 4：连续学习结果](fig/memgen-table4-continual.jpg)
 
 4. **推理效率**：在 SmolLM3-3B 的 KodCode 上，MemGen SFT 平均 3.48 秒，Vanilla 为 13.12 秒，准确率从 37.05% 升至 62.65%；在 Qwen3-8B 的 ALFWorld 上，MemGen SFT 为 20.08 秒，SFT 为 19.76 秒，准确率从 83.59% 升至 85.82%。不同任务的时间方向并不相同，不能把某个任务的更短耗时概括成固定加速。[原文 Table 7，PDF 第 23 页](zotero://open-pdf/library/items/5J6AAKWL?page=23)
 
-![[fig/memgen-table7-efficiency.jpg|1000]]
+![MemGen 表 7：推理效率](fig/memgen-table7-efficiency.jpg)
 
 ## 研究结论
 

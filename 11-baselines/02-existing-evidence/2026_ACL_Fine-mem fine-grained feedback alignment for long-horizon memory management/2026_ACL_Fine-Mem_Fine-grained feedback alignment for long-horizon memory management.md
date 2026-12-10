@@ -66,7 +66,7 @@ status: "analyzed"
 2. **归因困难**：即使最终答对，也不知道是第几步的 INSERT 或 UPDATE 起了作用；把同一终局奖励平均发给所有步骤，会奖励很多无关动作。
 3. **保真与压缩冲突**：逐块完整保存会造成记忆线性膨胀；过度压缩又会丢掉后续问答需要的细节。
 
-![[./fig/fig1-paradigms.jpg|720]]
+![Fine-Mem 图 1：记忆管理方法对比](./fig/fig1-paradigms.jpg)
 
 > 图 1 对比了两条路线。workflow-based 系统依赖强模型和手工流程，成本较高，也不易扩展；training-based 系统训练小型专用 manager，但受到稀疏奖励和长程信用分配的限制。Fine-Mem 处理的是后一类系统的训练问题。[PDF 第 1 页](zotero://open-pdf/library/items/KRTWXYQJ?page=0)
 
@@ -102,7 +102,7 @@ manager 把长历史整理成可维护的外部记忆库，reasoner 只在回答
 
 ## 方法总览
 
-![[./fig/fig2-framework.jpg|920]]
+![Fine-Mem 图 2：训练框架](./fig/fig2-framework.jpg)
 
 > 图 2 左侧是 manager 按 chunk 更新记忆并接受全局/局部奖励的训练框架；右上是 CSR，用当前 chunk 生成的问答检查本步记忆是否保留了信息；右下是 EARA，用最终回答实际检索到的 memory item 反查其来源步骤，再分配终局奖励。[PDF 第 3 页](zotero://open-pdf/library/items/KRTWXYQJ?page=2)
 
@@ -206,7 +206,7 @@ $$
 
 ### 训练数据
 
-![[./fig/tab7-train-data.jpg|620]]
+![Fine-Mem 表 7：训练数据](./fig/tab7-train-data.jpg)
 
 训练集沿用 Mem-$\alpha$ 的多任务混合，并增加 CSR 的 chunk-level QA：
 
@@ -224,7 +224,7 @@ $$
 - **三类能力**：Accurate Retrieval（AR）、Test-Time Learning（TTL）、Long-Range Understanding（LRU）。
 - **五类指标**：Substring Exact Match、Exact Match、Source-based、Qwen3-32B LLM-as-Judge、Keyword Hit。
 
-![[./fig/tab8-eval-data.jpg|820]]
+![Fine-Mem 表 8：评测数据](./fig/tab8-eval-data.jpg)
 
 > 表 8 有一个需要注意的统计问题：MAB 中若干 OOD 分类子集只有 1 个 instance，RULER-QA1/2 合计只有 2 个 instance，只是每个 instance 内含很多 query。因此，表中平均分不能视为大量独立样本上的稳定均值，论文也没有给出多次运行的标准差。[PDF 第 16 页](zotero://open-pdf/library/items/KRTWXYQJ?page=15)
 
@@ -253,7 +253,7 @@ Memory-R1 因代码和数据未公开而未进入主表。作者用“只有全�
 
 ### Memalpha（ID）
 
-![[./fig/tab1-memalpha.jpg|900]]
+![Fine-Mem 表 1：Memalpha 结果](./fig/tab1-memalpha.jpg)
 
 | 方法 | 平均分 | 平均记忆长度 |
 | --- | ---: | ---: |
@@ -269,7 +269,7 @@ Memory-R1 因代码和数据未公开而未进入主表。作者用“只有全�
 
 ### MemoryAgentBench（OOD）
 
-![[./fig/tab2-mab.jpg|900]]
+![Fine-Mem 表 2：MemoryAgentBench 结果](./fig/tab2-mab.jpg)
 
 | 方法 | 平均分 | 平均记忆长度 |
 | --- | ---: | ---: |
@@ -287,7 +287,7 @@ Memory-R1 因代码和数据未公开而未进入主表。作者用“只有全�
 
 ### CSR 与 EARA 的互补性
 
-![[./fig/tab3-ablation.jpg|650]]
+![Fine-Mem 表 3：CSR 与 EARA 消融](./fig/tab3-ablation.jpg)
 
 | 变体 | 平均性能 | 平均记忆长度 | 说明 |
 | --- | ---: | ---: | --- |
@@ -303,7 +303,7 @@ Memory-R1 因代码和数据未公开而未进入主表。作者用“只有全�
 - $w_1$ 从 0.5 提高到 1.0 会使平均性能从 0.546 降至 0.497，平均长度从 79.1K 增至 83.7K：局部保真奖励太强会鼓励过度记忆。
 - $w_2$ 从 0.05 提高到 0.10 或 0.20 并没有稳定缩短 OOD 记忆，反而使 MAB 长度从 148K 增到 165K/151K，说明强压缩奖励可能破坏策略并产生补偿性行为。
 
-![[./fig/fig3-beta.jpg|600]]
+![Fine-Mem 图 3：奖励系数 β 的影响](./fig/fig3-beta.jpg)
 
 - $\beta=0.5$ 时 ID 与 OOD 都达到峰值。$\beta$ 太高会把奖励集中到少数检索步骤，再次造成监督稀疏；太低则接近均匀分配，失去精确归因。
 - EARA 的证据权重并非越高越好；保留一定的均匀基础信用有助于避免监督再次变得稀疏。
@@ -311,7 +311,7 @@ Memory-R1 因代码和数据未公开而未进入主表。作者用“只有全�
 
 ## 跨模型泛化
 
-![[./fig/tab6-backbones.jpg|620]]
+![Fine-Mem 表 6：不同基座模型的结果](./fig/tab6-backbones.jpg)
 
 | Manager backbone | Base 平均分 | Fine-Mem 平均分 | 绝对增益 | Base / Fine-Mem 长度 |
 | --- | ---: | ---: | ---: | ---: |
