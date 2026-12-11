@@ -1,0 +1,122 @@
+{
+  "date": "2026-12-11",
+  "checks": {
+    "integration_tests": {
+      "result": "passed",
+      "count": 19,
+      "command": "PYTHONPATH=memrsi-penguin/integration OMP_NUM_THREADS=4 OPENBLAS_NUM_THREADS=4 .venv/memrsi-api/bin/python -m pytest memrsi-penguin/integration/tests -q",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/integration-final-pytest.log",
+        "size_bytes": 100,
+        "sha256": "493c80e8b68c0cba2fa67d1d2c0f3bea59d6bcb428bd8f2fa563820ffcf25e07"
+      }
+    },
+    "upstream_available_tests": {
+      "result": "passed_with_explicit_module_exclusion",
+      "count": 312,
+      "excluded_module": "benchmark/run/test_vllm_openai_reward_agent.py",
+      "reason": "qwen_vl_utils not installed; paper visual/vLLM runtime not provisioned",
+      "command": "PYTHONPATH=<repo>/.venv/memrsi-api/lib/python3.11/site-packages:benchmark OMP_NUM_THREADS=4 CUDA_VISIBLE_DEVICES= <repo>/.venv/memrsi-train/bin/python -m pytest benchmark evaluation --ignore=benchmark/run/test_vllm_openai_reward_agent.py -q",
+      "cwd": "memrsi-penguin/upstream/MemRSI",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/upstream-available-pytest.log",
+        "size_bytes": 897,
+        "sha256": "0535591de89ca05ed7a543315c757240a5c508910f83a04560a13171a2673e6b"
+      }
+    },
+    "upstream_full_api_env": {
+      "result": "collection_failed",
+      "reason": "base Transformers lacks Qwen2VLForConditionalGeneration",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/upstream-full-pytest.log",
+        "size_bytes": 1200,
+        "sha256": "4b5dfc2229dbf199abf7936c40be348cd1fa5edcd9c3524d7b8aa56cd275e5f1"
+      }
+    },
+    "upstream_full_training_overlay": {
+      "result": "collection_failed",
+      "reason": "missing qwen_vl_utils",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/upstream-full-pytest-train-env.log",
+        "size_bytes": 1543,
+        "sha256": "b195476c2cdc1ce5b92259aae8513e4e71f7d79646035113a9bf9253fd1469d9"
+      }
+    },
+    "plugin-typecheck": {
+      "result": "passed",
+      "command": "npm run typecheck",
+      "cwd": "memrsi-penguin/integration/plugins/memrsi-rsi-toolkit",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/plugin-typecheck.log",
+        "size_bytes": 87,
+        "sha256": "d10235140dcf190eafd9c9a1a98c93e923375b01fc834e4441af388261abedd6"
+      }
+    },
+    "plugin-tests": {
+      "result": "passed",
+      "command": "npm test",
+      "cwd": "memrsi-penguin/integration/plugins/memrsi-rsi-toolkit",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/plugin-tests.log",
+        "size_bytes": 238,
+        "sha256": "75ba9d6f6a74951bcfbba540ae58a445e6218e575fc0391c4ae62825cefa1cae"
+      }
+    },
+    "plugin-format": {
+      "result": "passed",
+      "command": "npm run format:check",
+      "cwd": "memrsi-penguin/integration/plugins/memrsi-rsi-toolkit",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/plugin-format.log",
+        "size_bytes": 145,
+        "sha256": "d1dc4ae0dd8ac4bf2aa89c0f0f9980f5614bbee3c500b6a1bf5e1331339b9b45"
+      }
+    },
+    "plugin-packcheck": {
+      "result": "passed",
+      "command": "npm run pack:check",
+      "cwd": "memrsi-penguin/integration/plugins/memrsi-rsi-toolkit",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/plugin-packcheck.log",
+        "size_bytes": 244,
+        "sha256": "905cd97d82685741ee5220f318d4c2f12c4670da4c8c57b4544a05f55eb52079"
+      }
+    },
+    "scoreboard-contract": {
+      "result": "passed",
+      "command": "node test/check-scoreboard.mjs ../../../upstream/penguin-harness-rsi-platform ../../../artifacts/2026-12-11-memrsi-deepseek-paired24/scoreboard.yaml",
+      "cwd": "memrsi-penguin/integration/plugins/memrsi-rsi-toolkit",
+      "log": {
+        "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/scoreboard-contract.log",
+        "size_bytes": 194,
+        "sha256": "63a66608a6b37e501d081786c21f3b96ba250813ded2efb3fb86193f26f04414"
+      }
+    }
+  },
+  "plugin_build": "passed; penguin-gen-ifaces reported 1 interface and 0 types",
+  "upstream_tracked_status": {
+    "MemRSI": "",
+    "penguin-harness-rsi-platform": "",
+    "penguin-harness": ""
+  },
+  "secret_audit": {
+    "files_scanned": 83,
+    "actual_credential_matches_in_intended_files": 0
+  },
+  "known_limits": [
+    "No complete Penguin UI session/import verification",
+    "No immutable DeepSeek serving revision",
+    "No full paper training environment or SC-GRPO",
+    "Independent reviewer returned concrete findings, then its own service quota interrupted the final review; main thread verified fixes with regression tests"
+  ],
+  "review_fixes": [
+    "Malformed usage writes failure ledger and reserves unknown tokens",
+    "5xx reserves potentially billed tokens before retry",
+    "Unrecorded manager prompt environment overrides rejected",
+    "Training generation gate separately verifies source IDs; SFT8 post-run audit fails on invented D1:1:1"
+  ],
+  "documentation_links": {
+    "checked": 56,
+    "missing": 0
+  }
+}

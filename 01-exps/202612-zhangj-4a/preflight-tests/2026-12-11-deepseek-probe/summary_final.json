@@ -1,0 +1,18 @@
+{
+  "status": "success",
+  "evidence_class": "smoke",
+  "requested_model": "deepseek-flash",
+  "resolved_model": "deepseek-flash",
+  "api": {
+    "attempts": 1,
+    "total_tokens_or_reserved": 43,
+    "prompt_tokens": 37,
+    "completion_tokens": 6,
+    "resolved_models": [
+      "deepseek-flash"
+    ],
+    "cost_usd": null,
+    "cost_status": "unknown; no verified price table or billed cost supplied"
+  },
+  "end_time": "2026-12-11T00:23:48.184419+08:00"
+}

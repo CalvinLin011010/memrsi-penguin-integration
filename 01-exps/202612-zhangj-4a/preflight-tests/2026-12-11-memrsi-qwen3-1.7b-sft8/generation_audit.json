@@ -1,0 +1,19 @@
+{
+  "audit_type": "post-run source grounding audit; original summary preserved",
+  "expected_source_ids": [
+    "D1:1"
+  ],
+  "generation_file_sha256": "0a6d2be782de43fa2225b3d07c3be1d1363a31a235fda591babf57c87c7c9892",
+  "schema_valid": true,
+  "source_audit": {
+    "grounded": false,
+    "unknown_source_ids": [
+      "D1:1:1"
+    ],
+    "missing_source_actions": 0,
+    "source_ids": [
+      "D1:1:1"
+    ]
+  },
+  "generation_gate_passed": false
+}

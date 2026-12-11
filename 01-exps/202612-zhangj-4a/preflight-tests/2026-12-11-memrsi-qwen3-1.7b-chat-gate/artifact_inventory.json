@@ -1,0 +1,75 @@
+{
+  "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/2026-12-11-memrsi-qwen3-1.7b-chat-gate",
+  "files": [
+    {
+      "path": "adapter/README.md",
+      "size_bytes": 5118,
+      "sha256": "2d46a405e198d752fc465dbeb238715c3c0773d6aaf923b9abd613021c68e391"
+    },
+    {
+      "path": "adapter/adapter_config.json",
+      "size_bytes": 824,
+      "sha256": "a6e2a9356f70295c1c0af5ab979291b96025a8a5d151000659fea4cd9ebf110b"
+    },
+    {
+      "path": "adapter/adapter_model.safetensors",
+      "size_bytes": 12874640,
+      "sha256": "0eaa3592550e0dcdce69f084d653ad7236c3ba89a6dfabe9f8a44a34608cfa0a"
+    },
+    {
+      "path": "adapter/added_tokens.json",
+      "size_bytes": 707,
+      "sha256": "c0284b582e14987fbd3d5a2cb2bd139084371ed9acbae488829a1c900833c680"
+    },
+    {
+      "path": "adapter/merges.txt",
+      "size_bytes": 1671853,
+      "sha256": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5"
+    },
+    {
+      "path": "adapter/special_tokens_map.json",
+      "size_bytes": 613,
+      "sha256": "76862e765266b85aa9459767e33cbaf13970f327a0e88d1c65846c2ddd3a1ecd"
+    },
+    {
+      "path": "adapter/tokenizer.json",
+      "size_bytes": 11422654,
+      "sha256": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4"
+    },
+    {
+      "path": "adapter/tokenizer_config.json",
+      "size_bytes": 9762,
+      "sha256": "3c0884a30471f4f542dc89630f62a380bb70a341fafda826136a7be921fec7ea"
+    },
+    {
+      "path": "adapter/vocab.json",
+      "size_bytes": 2776833,
+      "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910"
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": 16489,
+      "sha256": "ffa051db693e79800a7fffeb095f2d808142522c661124112daacb21b642f309"
+    },
+    {
+      "path": "reload_generation.json",
+      "size_bytes": 1100,
+      "sha256": "05148af8d74d38e6353d81ccc8086736a5ac431a02692e4b1814b674ac6cde35"
+    },
+    {
+      "path": "summary_final.json",
+      "size_bytes": 1739,
+      "sha256": "8e11ae660d7c1dcd7770bcba2ec86a0eb7dd205d262b91cc9f7e13587dc16a55"
+    },
+    {
+      "path": "training_state.pt",
+      "size_bytes": 25887032,
+      "sha256": "ccf505c0888bdb23617ba58eaa2f2c418a16261b5ad829a0825bf4be9cd3bb20"
+    },
+    {
+      "path": "training_steps.jsonl",
+      "size_bytes": 245,
+      "sha256": "9be1f3bc5db2e44fb244a12b0387ff944cdd1ea680f27e105d31b8d06196cbab"
+    }
+  ]
+}

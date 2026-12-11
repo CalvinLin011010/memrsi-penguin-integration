@@ -1,0 +1,45 @@
+evaluations:
+- time: '2026-12-11T00:24:32.828142+08:00'
+  agent_id: full_history
+  version: 2026-12-11-memrsi-api-smoke
+  provider: deepseek
+  model_id: deepseek-flash
+  thinking_level: disabled
+  summary_title: MemRSI custom development benchmark
+  summary: API-adaptation; training-prefix; caption-only; 100 * judge_score; not an
+    existing leaderboard benchmark
+  score: 100.0
+  cost: null
+  duration_ms: 622
+  cases:
+  - case: AI_Robotics_Automation_Future_Tech::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 622
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 622
+      session_id: 2026-12-11-memrsi-api-smoke/full_history/AI_Robotics_Automation_Future_Tech::qa_0000
+- time: '2026-12-11T00:24:32.828142+08:00'
+  agent_id: memrsi
+  version: 2026-12-11-memrsi-api-smoke
+  provider: deepseek
+  model_id: deepseek-flash
+  thinking_level: disabled
+  summary_title: MemRSI custom development benchmark
+  summary: API-adaptation; training-prefix; caption-only; 100 * judge_score; not an
+    existing leaderboard benchmark
+  score: 100.0
+  cost: null
+  duration_ms: 680
+  cases:
+  - case: AI_Robotics_Automation_Future_Tech::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 680
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 680
+      session_id: 2026-12-11-memrsi-api-smoke/memrsi/AI_Robotics_Automation_Future_Tech::qa_0000

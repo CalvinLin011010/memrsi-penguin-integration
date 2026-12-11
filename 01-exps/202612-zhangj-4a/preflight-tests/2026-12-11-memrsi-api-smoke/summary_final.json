@@ -1,0 +1,58 @@
+{
+  "status": "completed",
+  "evidence_class": "API-adaptation",
+  "start_time": "2026-12-11T00:24:32.828142+08:00",
+  "metrics": {
+    "full_history": {
+      "count": 1,
+      "token_f1": 1.0,
+      "exact_match": 1.0,
+      "judge_score": 1.0,
+      "by_conversation": {
+        "AI_Robotics_Automation_Future_Tech": {
+          "count": 1,
+          "token_f1": 1.0,
+          "exact_match": 1.0,
+          "judge_score": 1.0
+        }
+      }
+    },
+    "memrsi": {
+      "count": 1,
+      "token_f1": 1.0,
+      "exact_match": 1.0,
+      "judge_score": 1.0,
+      "by_conversation": {
+        "AI_Robotics_Automation_Future_Tech": {
+          "count": 1,
+          "token_f1": 1.0,
+          "exact_match": 1.0,
+          "judge_score": 1.0
+        }
+      }
+    }
+  },
+  "paired_qa_count": 1,
+  "transaction_count": 1,
+  "valid_transactions": 1,
+  "transaction_valid_rate": 1.0,
+  "operation_counts": {
+    "ADD": 15
+  },
+  "memory_records": {
+    "AI_Robotics_Automation_Future_Tech": 15
+  },
+  "end_time": "2026-12-11T00:24:59.439589+08:00",
+  "runtime_seconds": 26.627,
+  "api": {
+    "attempts": 5,
+    "total_tokens_or_reserved": 21802,
+    "prompt_tokens": 17802,
+    "completion_tokens": 4000,
+    "resolved_models": [
+      "deepseek-flash"
+    ],
+    "cost_usd": null,
+    "cost_status": "unknown; no verified price table or billed cost supplied"
+  }
+}

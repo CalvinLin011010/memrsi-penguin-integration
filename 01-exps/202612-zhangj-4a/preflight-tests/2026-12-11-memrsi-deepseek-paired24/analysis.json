@@ -1,0 +1,53 @@
+{
+  "full_history": {
+    "count": 24,
+    "category_counts": {
+      "VS": 4,
+      "MR": 3,
+      "CD": 6,
+      "TR": 5,
+      "FR": 5,
+      "KR": 1
+    },
+    "mean_context_chars": 24914.208333333332,
+    "reader_prompt_tokens": 143517,
+    "judge_mean": 0.8125,
+    "judge_rounded_ge_0_5": 0.875,
+    "judge_distribution": {
+      "1.0": 18,
+      "0.0": 3,
+      "0.5": 3
+    }
+  },
+  "memrsi": {
+    "count": 24,
+    "category_counts": {
+      "VS": 4,
+      "MR": 3,
+      "CD": 6,
+      "TR": 5,
+      "FR": 5,
+      "KR": 1
+    },
+    "mean_context_chars": 38348.5,
+    "reader_prompt_tokens": 247727,
+    "judge_mean": 0.8125,
+    "judge_rounded_ge_0_5": 0.875,
+    "judge_distribution": {
+      "1.0": 18,
+      "0.0": 3,
+      "0.5": 3
+    }
+  },
+  "memory": {
+    "transactions": 9,
+    "strict_valid": 9,
+    "operation_counts": {
+      "ADD": 177,
+      "UPDATE": 2
+    },
+    "record_provenance_coverage": 1.0,
+    "source_id_grounding_rate": 1.0,
+    "note": "Coverage is checked at each memory snapshot; reused records appear in multiple snapshots."
+  }
+}

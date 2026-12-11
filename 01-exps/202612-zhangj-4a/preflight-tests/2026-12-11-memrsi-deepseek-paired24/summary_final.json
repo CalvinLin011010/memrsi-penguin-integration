@@ -1,0 +1,85 @@
+{
+  "status": "completed",
+  "evidence_class": "API-adaptation",
+  "start_time": "2026-12-11T00:26:03.348579+08:00",
+  "metrics": {
+    "full_history": {
+      "count": 24,
+      "token_f1": 0.5362246174746175,
+      "exact_match": 0.4166666666666667,
+      "judge_score": 0.8125,
+      "by_conversation": {
+        "AI_Robotics_Automation_Future_Tech": {
+          "count": 8,
+          "token_f1": 0.5027777777777778,
+          "exact_match": 0.375,
+          "judge_score": 0.625
+        },
+        "Academic_Animal_Pet_Research_Life": {
+          "count": 8,
+          "token_f1": 0.6916666666666667,
+          "exact_match": 0.625,
+          "judge_score": 1.0
+        },
+        "Architecture_Art_Culture_Exhibition_Technology": {
+          "count": 8,
+          "token_f1": 0.414229407979408,
+          "exact_match": 0.25,
+          "judge_score": 0.8125
+        }
+      }
+    },
+    "memrsi": {
+      "count": 24,
+      "token_f1": 0.5416764325461824,
+      "exact_match": 0.4166666666666667,
+      "judge_score": 0.8125,
+      "by_conversation": {
+        "AI_Robotics_Automation_Future_Tech": {
+          "count": 8,
+          "token_f1": 0.5038306451612903,
+          "exact_match": 0.375,
+          "judge_score": 0.625
+        },
+        "Academic_Animal_Pet_Research_Life": {
+          "count": 8,
+          "token_f1": 0.6729166666666667,
+          "exact_match": 0.625,
+          "judge_score": 1.0
+        },
+        "Architecture_Art_Culture_Exhibition_Technology": {
+          "count": 8,
+          "token_f1": 0.4482819858105899,
+          "exact_match": 0.25,
+          "judge_score": 0.8125
+        }
+      }
+    }
+  },
+  "paired_qa_count": 24,
+  "transaction_count": 9,
+  "valid_transactions": 9,
+  "transaction_valid_rate": 1.0,
+  "operation_counts": {
+    "ADD": 177,
+    "UPDATE": 2
+  },
+  "memory_records": {
+    "AI_Robotics_Automation_Future_Tech": 56,
+    "Academic_Animal_Pet_Research_Life": 71,
+    "Architecture_Art_Culture_Exhibition_Technology": 50
+  },
+  "end_time": "2026-12-11T00:29:25.465617+08:00",
+  "runtime_seconds": 202.147,
+  "api": {
+    "attempts": 105,
+    "total_tokens_or_reserved": 589570,
+    "prompt_tokens": 539856,
+    "completion_tokens": 49714,
+    "resolved_models": [
+      "deepseek-flash"
+    ],
+    "cost_usd": null,
+    "cost_status": "unknown; no verified price table or billed cost supplied"
+  }
+}

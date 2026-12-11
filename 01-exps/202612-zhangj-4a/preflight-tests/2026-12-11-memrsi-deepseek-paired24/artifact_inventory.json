@@ -1,0 +1,60 @@
+{
+  "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/2026-12-11-memrsi-deepseek-paired24",
+  "files": [
+    {
+      "path": "api_calls.jsonl",
+      "size_bytes": 83897,
+      "sha256": "18c6dc3d1f5c52891f24ba0b9f653d3fadf45a64b52895503ece89138edd7005"
+    },
+    {
+      "path": "case_scores.jsonl",
+      "size_bytes": 110119,
+      "sha256": "0639eac76ba563f9ba3abbcca5a96f53be96f4d3aa84c7ff13fa820184bf47ee"
+    },
+    {
+      "path": "manager_sft_candidates.jsonl",
+      "size_bytes": 766433,
+      "sha256": "686dd6777ff4269c76becff39115964ff9e52a6e640de903f864a217ad399060"
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": 14502,
+      "sha256": "d01abc070da1f07f0f4f4febce7dea8c34d58f0df72af34c8fa47262a3392954"
+    },
+    {
+      "path": "memory-AI_Robotics_Automation_Future_Tech.json",
+      "size_bytes": 100139,
+      "sha256": "f7fc05b11e680487a201c19ec441dac4d6893799ce40138d07d08846b20f22eb"
+    },
+    {
+      "path": "memory-Academic_Animal_Pet_Research_Life.json",
+      "size_bytes": 99512,
+      "sha256": "6241deec72be71db100d20c0c2ffbeb74583eb31bb681d17ee89a39ff2f9353c"
+    },
+    {
+      "path": "memory-Architecture_Art_Culture_Exhibition_Technology.json",
+      "size_bytes": 77277,
+      "sha256": "1da670c7549923463203d18815e1633ef6c8c682178dc6bd9c75e5e635202c1a"
+    },
+    {
+      "path": "scoreboard.yaml",
+      "size_bytes": 14863,
+      "sha256": "945db3911636f7c79d576039bcfa38d3f842d080943967bb0d3b580af0c47871"
+    },
+    {
+      "path": "selection.json",
+      "size_bytes": 2739,
+      "sha256": "3dc301bec95d5aafea7893f40b98e1b8348d6eef8ecf57c4fb1200a99a0d1c88"
+    },
+    {
+      "path": "summary_final.json",
+      "size_bytes": 2364,
+      "sha256": "0586dbe468b385956413b510d1e0f8ba19374e8a135b33c512eeced6b73acf99"
+    },
+    {
+      "path": "transactions.jsonl",
+      "size_bytes": 230077,
+      "sha256": "4c983bcf25df4328a536c5883a2dde8e5d54d6b0df8d5714d342dec46c13e2bc"
+    }
+  ]
+}

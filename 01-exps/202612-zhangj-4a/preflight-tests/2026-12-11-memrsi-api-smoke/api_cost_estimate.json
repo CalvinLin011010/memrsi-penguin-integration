@@ -1,0 +1,64 @@
+{
+  "source_url": "https://api-docs.deepseek.com/quick_start/pricing",
+  "snapshot_sha256": "92048d20fbc5dd6be1f045cb3d09c706a8a60262f638cfe5f2688be0053ed157",
+  "retrieved_date": "2026-12-11",
+  "model": "deepseek-flash",
+  "documented_model_version": "DeepSeek-V4.1-Flash-1017",
+  "offpeak_usd_per_million": {
+    "cache_hit": 0.003,
+    "cache_miss": 0.15,
+    "completion": 0.6
+  },
+  "peak_usd_per_million": {
+    "cache_hit": 0.006,
+    "cache_miss": 0.3,
+    "completion": 1.2
+  },
+  "status": "estimate from public prices and observed usage, not provider billing statement",
+  "groups": {
+    "manager": {
+      "calls": 1,
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 9156,
+      "completion_tokens": 3930,
+      "retries": 0,
+      "estimated_offpeak_usd": 0.0037313999999999997
+    },
+    "reader/full_history": {
+      "calls": 1,
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 2501,
+      "completion_tokens": 6,
+      "retries": 0,
+      "estimated_offpeak_usd": 0.00037875
+    },
+    "judge/full_history": {
+      "calls": 1,
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 592,
+      "completion_tokens": 29,
+      "retries": 0,
+      "estimated_offpeak_usd": 0.00010619999999999999
+    },
+    "reader/memrsi": {
+      "calls": 1,
+      "cache_hit_tokens": 0,
+      "cache_miss_tokens": 4961,
+      "completion_tokens": 6,
+      "retries": 0,
+      "estimated_offpeak_usd": 0.00074775
+    },
+    "judge/memrsi": {
+      "calls": 1,
+      "cache_hit_tokens": 384,
+      "cache_miss_tokens": 208,
+      "completion_tokens": 29,
+      "retries": 0,
+      "estimated_offpeak_usd": 4.9751999999999994e-05
+    }
+  },
+  "estimated_offpeak_usd": 0.005013852,
+  "verified_offpeak_window": true,
+  "estimated_usd": 0.005013852,
+  "unknown_usage_attempts": 0
+}

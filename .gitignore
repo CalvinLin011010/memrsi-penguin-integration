@@ -1,3 +1,4 @@
+.venv
 .env
 .env.*
 !.env.example
@@ -5,3 +6,17 @@
 **/*.key
 **/credentials.json
 **/secrets.json
+
+AGENTS.md
+
+tmp/*
+
+# Integration source checkouts and large runtime artifacts
+memrsi-penguin/upstream/
+memrsi-penguin/artifacts/
+memrsi-penguin/tools/
+**/__pycache__/
+**/.pytest_cache/
+**/node_modules/
+**/dist/
+.superpowers/

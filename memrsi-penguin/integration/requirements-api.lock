@@ -1,0 +1,19 @@
+# Exact local overlay packages; base Python/torch are captured in environment-base.json.
+pytest==8.3.5
+httpx==0.28.1
+PyYAML==6.0.3
+nltk==3.9.4
+iniconfig==2.3.1
+packaging==26.4
+pluggy==1.7.0
+anyio==4.16.0
+certifi==2026.11.20
+httpcore==1.0.9
+idna==3.21
+h11==0.16.0
+typing_extensions==4.16.0
+click==8.5.1
+joblib==1.6.0
+regex==2026.12.8
+tqdm==4.70.1
+cloudpickle==3.1.3

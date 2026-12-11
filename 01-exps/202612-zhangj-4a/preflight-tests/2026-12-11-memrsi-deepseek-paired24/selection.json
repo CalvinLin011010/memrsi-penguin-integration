@@ -1,0 +1,95 @@
+[
+  {
+    "conversation": "AI_Robotics_Automation_Future_Tech",
+    "session": "D1",
+    "start_turn": 0,
+    "end_turn": 10,
+    "qa_ids": [
+      "AI_Robotics_Automation_Future_Tech::qa_0000",
+      "AI_Robotics_Automation_Future_Tech::qa_0001",
+      "AI_Robotics_Automation_Future_Tech::qa_0002",
+      "AI_Robotics_Automation_Future_Tech::qa_0004"
+    ]
+  },
+  {
+    "conversation": "AI_Robotics_Automation_Future_Tech",
+    "session": "D2",
+    "start_turn": 11,
+    "end_turn": 42,
+    "qa_ids": [
+      "AI_Robotics_Automation_Future_Tech::qa_0005",
+      "AI_Robotics_Automation_Future_Tech::qa_0007",
+      "AI_Robotics_Automation_Future_Tech::qa_0008",
+      "AI_Robotics_Automation_Future_Tech::qa_0009"
+    ]
+  },
+  {
+    "conversation": "AI_Robotics_Automation_Future_Tech",
+    "session": "D3",
+    "start_turn": 43,
+    "end_turn": 53,
+    "qa_ids": []
+  },
+  {
+    "conversation": "Academic_Animal_Pet_Research_Life",
+    "session": "D1",
+    "start_turn": 0,
+    "end_turn": 11,
+    "qa_ids": [
+      "Academic_Animal_Pet_Research_Life::qa_0000"
+    ]
+  },
+  {
+    "conversation": "Academic_Animal_Pet_Research_Life",
+    "session": "D2",
+    "start_turn": 12,
+    "end_turn": 23,
+    "qa_ids": [
+      "Academic_Animal_Pet_Research_Life::qa_0002",
+      "Academic_Animal_Pet_Research_Life::qa_0008",
+      "Academic_Animal_Pet_Research_Life::qa_0009",
+      "Academic_Animal_Pet_Research_Life::qa_0010",
+      "Academic_Animal_Pet_Research_Life::qa_0011",
+      "Academic_Animal_Pet_Research_Life::qa_0012",
+      "Academic_Animal_Pet_Research_Life::qa_0013"
+    ]
+  },
+  {
+    "conversation": "Academic_Animal_Pet_Research_Life",
+    "session": "D3",
+    "start_turn": 24,
+    "end_turn": 40,
+    "qa_ids": []
+  },
+  {
+    "conversation": "Architecture_Art_Culture_Exhibition_Technology",
+    "session": "D1",
+    "start_turn": 0,
+    "end_turn": 9,
+    "qa_ids": [
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0000"
+    ]
+  },
+  {
+    "conversation": "Architecture_Art_Culture_Exhibition_Technology",
+    "session": "D2",
+    "start_turn": 10,
+    "end_turn": 20,
+    "qa_ids": [
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0002",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0003",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0004",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0005",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0006",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0007",
+      "Architecture_Art_Culture_Exhibition_Technology::qa_0011"
+    ]
+  },
+  {
+    "conversation": "Architecture_Art_Culture_Exhibition_Technology",
+    "session": "D3",
+    "start_turn": 21,
+    "end_turn": 35,
+    "qa_ids": []
+  }
+]

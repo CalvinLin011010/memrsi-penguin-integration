@@ -1,0 +1,26 @@
+{
+  "MemRL": {
+    "url": "https://github.com/MemTensor/MemRL.git",
+    "commit": "c1b322ca43de36ddf64c6712f89d0095bfc35ce0"
+  },
+  "MemFactory": {
+    "url": "https://github.com/MemTensor/MemFactory.git",
+    "commit": "de026d8f1f7a9913a5a9cb42e15c38cbad9544da"
+  },
+  "locomo": {
+    "url": "https://github.com/snap-research/locomo.git",
+    "commit": "3eb6f2c585f5e1699204e3c3bdf7adc5c28cb376"
+  },
+  "MemRSI": {
+    "url": "https://github.com/Litong-Liu/MemRSI.git",
+    "commit": "c294fbe0f6236469a53ce9d9f27b3901942e189d"
+  },
+  "penguin-harness-rsi-platform": {
+    "url": "https://github.com/Prism-Shadow/penguin-harness-rsi-platform.git",
+    "commit": "e7f50c2197da0d3d1581df98c36a883bcf9d551d"
+  },
+  "penguin-harness": {
+    "url": "https://github.com/Prism-Shadow/penguin-harness.git",
+    "commit": "f37e28cbad4e43531edb5ec5011ade37c8dc5e41"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/2026-12-11-deepseek-probe",
+  "files": [
+    {
+      "path": "api_calls.jsonl",
+      "size_bytes": 739,
+      "sha256": "b62d89f4676babeab370787d2a0137e9532eb02864edadafb4a23c9ea2b03302"
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": 13162,
+      "sha256": "175d7209292d1163351c6bac68e5d7244018ea4316a81f0d1cc6e3f67133f1fc"
+    },
+    {
+      "path": "summary_final.json",
+      "size_bytes": 461,
+      "sha256": "62c6cefd153cbcc86bfa03f82d315e35f107f19091dca790bda2ce8e707e0663"
+    }
+  ]
+}

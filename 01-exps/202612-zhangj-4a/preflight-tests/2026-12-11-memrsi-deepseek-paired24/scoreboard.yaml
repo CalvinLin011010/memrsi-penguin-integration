@@ -1,0 +1,459 @@
+evaluations:
+- time: '2026-12-11T00:26:03.348579+08:00'
+  agent_id: full_history
+  version: 2026-12-11-memrsi-deepseek-paired24
+  provider: deepseek
+  model_id: deepseek-flash
+  thinking_level: disabled
+  summary_title: MemRSI custom development benchmark
+  summary: API-adaptation; training-prefix; caption-only; 100 * judge_score; not an
+    existing leaderboard benchmark
+  score: 81.25
+  cost: null
+  duration_ms: 1214
+  cases:
+  - case: AI_Robotics_Automation_Future_Tech::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 1315
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1315
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0000
+  - case: AI_Robotics_Automation_Future_Tech::qa_0001
+    score: 100.0
+    cost: null
+    duration_ms: 1111
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1111
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0001
+  - case: AI_Robotics_Automation_Future_Tech::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 1278
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1278
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0002
+  - case: AI_Robotics_Automation_Future_Tech::qa_0004
+    score: 0.0
+    cost: null
+    duration_ms: 1068
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 1068
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0004
+  - case: AI_Robotics_Automation_Future_Tech::qa_0005
+    score: 100.0
+    cost: null
+    duration_ms: 788
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 788
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0005
+  - case: AI_Robotics_Automation_Future_Tech::qa_0007
+    score: 0.0
+    cost: null
+    duration_ms: 1609
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 1609
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0007
+  - case: AI_Robotics_Automation_Future_Tech::qa_0008
+    score: 100.0
+    cost: null
+    duration_ms: 1251
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1251
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0008
+  - case: AI_Robotics_Automation_Future_Tech::qa_0009
+    score: 0.0
+    cost: null
+    duration_ms: 872
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 872
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/AI_Robotics_Automation_Future_Tech::qa_0009
+  - case: Academic_Animal_Pet_Research_Life::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 1264
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1264
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0000
+  - case: Academic_Animal_Pet_Research_Life::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 1235
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1235
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0002
+  - case: Academic_Animal_Pet_Research_Life::qa_0008
+    score: 100.0
+    cost: null
+    duration_ms: 1340
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1340
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0008
+  - case: Academic_Animal_Pet_Research_Life::qa_0009
+    score: 100.0
+    cost: null
+    duration_ms: 1318
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1318
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0009
+  - case: Academic_Animal_Pet_Research_Life::qa_0010
+    score: 100.0
+    cost: null
+    duration_ms: 990
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 990
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0010
+  - case: Academic_Animal_Pet_Research_Life::qa_0011
+    score: 100.0
+    cost: null
+    duration_ms: 1779
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1779
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0011
+  - case: Academic_Animal_Pet_Research_Life::qa_0012
+    score: 100.0
+    cost: null
+    duration_ms: 909
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 909
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0012
+  - case: Academic_Animal_Pet_Research_Life::qa_0013
+    score: 100.0
+    cost: null
+    duration_ms: 809
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 809
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Academic_Animal_Pet_Research_Life::qa_0013
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 1229
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1229
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0000
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 1184
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1184
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0002
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0003
+    score: 50.0
+    cost: null
+    duration_ms: 1321
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1321
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0003
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0004
+    score: 50.0
+    cost: null
+    duration_ms: 1299
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1299
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0004
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0005
+    score: 100.0
+    cost: null
+    duration_ms: 1313
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1313
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0005
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0006
+    score: 50.0
+    cost: null
+    duration_ms: 1430
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1430
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0006
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0007
+    score: 100.0
+    cost: null
+    duration_ms: 1235
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1235
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0007
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0011
+    score: 100.0
+    cost: null
+    duration_ms: 1194
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1194
+      session_id: 2026-12-11-memrsi-deepseek-paired24/full_history/Architecture_Art_Culture_Exhibition_Technology::qa_0011
+- time: '2026-12-11T00:26:03.348579+08:00'
+  agent_id: memrsi
+  version: 2026-12-11-memrsi-deepseek-paired24
+  provider: deepseek
+  model_id: deepseek-flash
+  thinking_level: disabled
+  summary_title: MemRSI custom development benchmark
+  summary: API-adaptation; training-prefix; caption-only; 100 * judge_score; not an
+    existing leaderboard benchmark
+  score: 81.25
+  cost: null
+  duration_ms: 1155
+  cases:
+  - case: AI_Robotics_Automation_Future_Tech::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 1231
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1231
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0000
+  - case: AI_Robotics_Automation_Future_Tech::qa_0001
+    score: 100.0
+    cost: null
+    duration_ms: 1123
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1123
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0001
+  - case: AI_Robotics_Automation_Future_Tech::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 843
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 843
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0002
+  - case: AI_Robotics_Automation_Future_Tech::qa_0004
+    score: 0.0
+    cost: null
+    duration_ms: 993
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 993
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0004
+  - case: AI_Robotics_Automation_Future_Tech::qa_0005
+    score: 100.0
+    cost: null
+    duration_ms: 1263
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1263
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0005
+  - case: AI_Robotics_Automation_Future_Tech::qa_0007
+    score: 0.0
+    cost: null
+    duration_ms: 1066
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 1066
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0007
+  - case: AI_Robotics_Automation_Future_Tech::qa_0008
+    score: 100.0
+    cost: null
+    duration_ms: 1121
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1121
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0008
+  - case: AI_Robotics_Automation_Future_Tech::qa_0009
+    score: 0.0
+    cost: null
+    duration_ms: 1161
+    runs:
+    - score: 0.0
+      cost: null
+      duration_ms: 1161
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/AI_Robotics_Automation_Future_Tech::qa_0009
+  - case: Academic_Animal_Pet_Research_Life::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 664
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 664
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0000
+  - case: Academic_Animal_Pet_Research_Life::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 823
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 823
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0002
+  - case: Academic_Animal_Pet_Research_Life::qa_0008
+    score: 100.0
+    cost: null
+    duration_ms: 1279
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1279
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0008
+  - case: Academic_Animal_Pet_Research_Life::qa_0009
+    score: 100.0
+    cost: null
+    duration_ms: 1593
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1593
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0009
+  - case: Academic_Animal_Pet_Research_Life::qa_0010
+    score: 100.0
+    cost: null
+    duration_ms: 931
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 931
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0010
+  - case: Academic_Animal_Pet_Research_Life::qa_0011
+    score: 100.0
+    cost: null
+    duration_ms: 1471
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1471
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0011
+  - case: Academic_Animal_Pet_Research_Life::qa_0012
+    score: 100.0
+    cost: null
+    duration_ms: 1497
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1497
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0012
+  - case: Academic_Animal_Pet_Research_Life::qa_0013
+    score: 100.0
+    cost: null
+    duration_ms: 1520
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1520
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Academic_Animal_Pet_Research_Life::qa_0013
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0000
+    score: 100.0
+    cost: null
+    duration_ms: 843
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 843
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0000
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0002
+    score: 100.0
+    cost: null
+    duration_ms: 1563
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1563
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0002
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0003
+    score: 50.0
+    cost: null
+    duration_ms: 1078
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1078
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0003
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0004
+    score: 50.0
+    cost: null
+    duration_ms: 1214
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1214
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0004
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0005
+    score: 100.0
+    cost: null
+    duration_ms: 890
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 890
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0005
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0006
+    score: 50.0
+    cost: null
+    duration_ms: 1457
+    runs:
+    - score: 50.0
+      cost: null
+      duration_ms: 1457
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0006
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0007
+    score: 100.0
+    cost: null
+    duration_ms: 823
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 823
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0007
+  - case: Architecture_Art_Culture_Exhibition_Technology::qa_0011
+    score: 100.0
+    cost: null
+    duration_ms: 1265
+    runs:
+    - score: 100.0
+      cost: null
+      duration_ms: 1265
+      session_id: 2026-12-11-memrsi-deepseek-paired24/memrsi/Architecture_Art_Culture_Exhibition_Technology::qa_0011

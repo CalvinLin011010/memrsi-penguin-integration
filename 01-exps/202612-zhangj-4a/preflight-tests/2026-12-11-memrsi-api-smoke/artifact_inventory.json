@@ -1,0 +1,50 @@
+{
+  "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/2026-12-11-memrsi-api-smoke",
+  "files": [
+    {
+      "path": "api_calls.jsonl",
+      "size_bytes": 3944,
+      "sha256": "02d7a08312fa4e162aa585e440d09770cb133a95862366c985a0c8cfb8e77c00"
+    },
+    {
+      "path": "case_scores.jsonl",
+      "size_bytes": 4332,
+      "sha256": "76563cd0f84c800f070707752bd9092cf8ccc0f14a0b64d10098559b2d16207b"
+    },
+    {
+      "path": "manager_sft_candidates.jsonl",
+      "size_bytes": 62392,
+      "sha256": "74c840dadf4001dc2f7af55279eaa563a4cc5179f794cebc345b70328a514250"
+    },
+    {
+      "path": "manifest.json",
+      "size_bytes": 14369,
+      "sha256": "f270ec90b024a6c2173e6e4a7c36e381ad98ad42695a047267e886584369c6eb"
+    },
+    {
+      "path": "memory-AI_Robotics_Automation_Future_Tech.json",
+      "size_bytes": 24832,
+      "sha256": "52e916e946812183852d31cb5415807d834803b8a6a3c94529a45481a1ba7c90"
+    },
+    {
+      "path": "scoreboard.yaml",
+      "size_bytes": 1379,
+      "sha256": "eb97632b4469170ccf91d11ffd56cc3579e2b9afdac6e7781ccda80b4e372d22"
+    },
+    {
+      "path": "selection.json",
+      "size_bytes": 206,
+      "sha256": "e4d0e0fb900d02f68abb70b4734f2eb295849ddcf2203ed5c4c02d1933b7d381"
+    },
+    {
+      "path": "summary_final.json",
+      "size_bytes": 1369,
+      "sha256": "d530315e7e3958782869d83e44e23943728303a78c8c51c8316afe9a6abddbbc"
+    },
+    {
+      "path": "transactions.jsonl",
+      "size_bytes": 20470,
+      "sha256": "76dd32b54960921e315c2b7c8c92ac6fe9164ddc2963f1f9649908bfe8ce42d3"
+    }
+  ]
+}

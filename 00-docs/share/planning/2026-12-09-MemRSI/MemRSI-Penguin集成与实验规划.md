@@ -1,9 +1,9 @@
 ---
 title: MemRSI 接入 PenguinHarness 的代码核对与实验规划
 date: 2026-12-09
-updated: 2026-12-10
+updated: 2026-12-11
 owner: 林润
-status: 调研与规划
+status: API 集成与 reduced-scale SFT 已执行；论文训练未复现
 ---
 
 # MemRSI 接入 PenguinHarness 的代码核对与实验规划
@@ -17,6 +17,15 @@ status: 调研与规划
 首轮方法与精读资料索引：[11-baselines](../../../../11-baselines/README.md)。
 
 ## 结论
+
+### 2026-12-11 执行进展
+
+- 已在 4a 建立原始源码 / integration / artifacts 分离目录、`.venv/memrsi-api` 与 `.venv/memrsi-train`；上游 MemRSI 与 RSI platform commit 仍与本规划一致。运行环境是本机可用的 Python 3.11 / CUDA 12.1 torch overlay，未宣称安装了论文 Python 3.12 / CUDA 12.8 全栈。
+- DeepSeek `deepseek-flash`（当日官方文档映射 `DeepSeek-V4.1-Flash-1017`）已完成真实 provider probe、transaction smoke 和 3 conversations / 9 sessions / 24 paired QA 的开发实验。9/9 transaction 严格合法；MemRSI 与 full-history 的 judge 均值同为 0.8125、EM 同为 0.4167，F1 分别为 0.5417 / 0.5362，不构成明确收益证据。
+- API 配对实验采用原始 canonical executor、caption-only 和全 memory bank reader，没有复现论文 embedding/top-k 检索。MemRSI reader 输入 token 为基线约 1.73 倍；本轮应优先排查记忆膨胀和检索预算，不能直接扩大相同配方。
+- 用户本轮要求优先推进 MemRSI 训练，因此先用本地已有 Qwen3-1.7B 完成 MemRSI warmup 的 reduced-scale 可行性验证，而没有扩展到 MemFactory。69 条原始 SFT train 中保留完整长度 ≤12,288 的 8 条，已完成单步 gate 与 8 步短 SFT，峰值 allocated 约 10.48 GiB。raw prompt 的格式失败保留；chat template 一致化后单步保存/重载与来源 gate 通过，8 步模型 schema 通过但复核发现虚构来源 ID，未通过完整 generation gate。它不是 MemFactory，也不是原始 9B MemRSI。
+- Penguin toolkit 已构建，真实 package loader admission 与官方 scoreboard parser 验证通过。平台当前没有匹配 memory benchmark，不能直接比较已有 Sec/GDPEVO 榜单；完整 Workbench UI 和公开 package 发布尚未执行。
+- 每项运行的命令、费用估算、数据选择、资源快照、checkpoint hash、失败与边界见 [执行报告](../../../experiments/2026-12-11-MemRSI-Penguin-DeepSeek与训练试验.md) 和 [代码运行指南](../../../../memrsi-penguin/README.md)。以下原调研结论保留其 2026-12-09/10 时点语义。
 
 - MemRSI 官方代码、训练数据和 9B 演化审计记录已公开。2026-12-09 检查时，GitHub `main` 仍指向提交 `c294fbe0f6236469a53ce9d9f27b3901942e189d`，本机代码核对基于该提交。官方 README 仍将 LoRA checkpoints 标记为待发布。
 - Penguin 集成目标是 `Prism-Shadow/penguin-harness-rsi-platform` 中的独立 RSI toolkit，核心范围是 MemRSI runner、transaction manager 与 Mem-Gallery split adapter。社区 #90、#91、#95 的边界继续分别覆盖 benchmark、通用记忆底座和 RSI API。

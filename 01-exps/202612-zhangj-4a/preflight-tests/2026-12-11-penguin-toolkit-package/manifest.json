@@ -1,0 +1,63 @@
+{
+  "evidence_class": "smoke",
+  "package": {
+    "id": "@penguinharness/memrsi-rsi-toolkit@0.1.0",
+    "name": "@penguinharness/memrsi-rsi-toolkit",
+    "version": "0.1.0",
+    "size": 5449,
+    "unpackedSize": 12597,
+    "shasum": "15ddf98c29589283f68c149be6c53e8ecc4c3e16",
+    "integrity": "sha512-KFXPHuOKiNy1uXN/crlFxm5MjS/1S3M7pWEohh9wjncPDQYHGcqUYfovcyRsLfdujfgbGY0DTqY/ehwzg5L5uA==",
+    "filename": "penguinharness-memrsi-rsi-toolkit-0.1.0.tgz",
+    "files": [
+      {
+        "path": "LICENSE",
+        "size": 667,
+        "mode": 420
+      },
+      {
+        "path": "README.md",
+        "size": 1239,
+        "mode": 420
+      },
+      {
+        "path": "icon.svg",
+        "size": 281,
+        "mode": 420
+      },
+      {
+        "path": "ifaces.json",
+        "size": 2158,
+        "mode": 420
+      },
+      {
+        "path": "package.json",
+        "size": 1007,
+        "mode": 420
+      },
+      {
+        "path": "skills/memrsi-rsi-toolkit/references/results.md",
+        "size": 2254,
+        "mode": 420
+      },
+      {
+        "path": "skills/memrsi-rsi-toolkit/SKILL.md",
+        "size": 4991,
+        "mode": 420
+      }
+    ],
+    "entryCount": 7,
+    "bundled": []
+  },
+  "server_path": "/gemini/code/Tele-lr/RSI/Penguin-Integration/memrsi-penguin-integration/memrsi-penguin/artifacts/2026-12-11-penguin-toolkit-package/penguinharness-memrsi-rsi-toolkit-0.1.0.tgz",
+  "sha256": "a0acaf24e5d4a713372d4523b9b63ab40321f9dc3ca1c674f4b3eeabae6176be",
+  "node": "24.12.0",
+  "penguin_sdk": "0.2.19",
+  "platform_commit": "e7f50c2197da0d3d1581df98c36a883bcf9d551d",
+  "loader": "readLibraryPackage accepted category rsi, one Skill, modules=false",
+  "scoreboard": "official source parser accepted 2 evaluations x 24 cases, score 81.25 each",
+  "limits": [
+    "No full UI launch or installed agent execution",
+    "No npm publication or market index change"
+  ]
+}

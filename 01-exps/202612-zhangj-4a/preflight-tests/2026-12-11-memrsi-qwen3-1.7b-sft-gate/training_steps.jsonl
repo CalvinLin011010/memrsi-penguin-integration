@@ -1,0 +1,1 @@
+{"step": 1, "source_row": 0, "loss": 0.5029886364936829, "grad_norm": 1.0973906517028809, "seconds": 4.857416868209839, "sequence_length": 12013, "completion_tokens": 2918, "peak_allocated_bytes": 11255860736, "peak_reserved_bytes": 11842617344}
