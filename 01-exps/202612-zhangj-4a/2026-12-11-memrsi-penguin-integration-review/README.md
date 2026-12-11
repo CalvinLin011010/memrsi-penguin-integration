@@ -26,6 +26,17 @@ MemFactory Qwen3-1.7B 的 LoRA GRPO 更新了 16 次有效 step；27 个 rollout
 
 ## 目前实验产物与结果边界
 
+### 一眼可见的性能结果
+
+| 结果类型 | 实测结果 | 结论边界 |
+|---|---|---|
+| MemRSI API paired24 QA | 24 题：DeepSeek judge 0.8125（Penguin 显示 81.25/100）、EM 0.416667；与 full-history 对照的 judge/EM 完全相同；token F1 0.541676 vs 0.536225（差 +0.005452） | 3 个开发 conversation 的小样本适配；没有 held-out 或统计胜出结论 |
+| paired24 成本与延迟 | 105 次 API、589,570 tokens、约 202 秒；价目表估算 USD 0.05038862；MemRSI 含写入成本约为对照 7.49 倍 | 估算非实扣；reader 输入 token 多 72.6%，未证明压缩/成本优势 |
+| 本地生成/训练吞吐 | MemFactory base 1,682 memories / 6,496 秒；GRPO 1,682 / 9,892 秒；训练 16 有效更新 / 1,610 秒 | GPU2 单卡，显存峰值约 5.61–6.52 GiB allocated；reduced-scale |
+| 五方法 held-out 主榜 | `rag`、`memrsi`、`memrl`、`memfactory_base`、`memfactory_grpo` 当前均没有 reader QA 分数 | 五臂评测未启动；memory 已生成不等于回答性能已测 |
+
+原论文 LoCoMo 主实验给出 MemRSI-Env 68.8、MemRSI-Warmup 71.3、MemRSI 74.0 judge points；本项目 24 题 paired run 的 81.25/100 与论文不是同协议结果，不能据此称本项目超过论文。分数、协议边界及五臂状态的完整对照见 [LoCoMo v2 性能与论文对照表](../2026-12-11-memorybench-locomo-v2/README.md#性能测试与阶段结果列表)。
+
 MemFactory base 和 GRPO 两个 held-out memory 文件各包含 1,682 个唯一 case ID，GRPO 输出顺序与输入顺序一致，schema 含 `case_id`、`memory`、`token_usage`、完成原因和耗时字段，不含答案。GRPO 文件 SHA-256 为 `e1e83a9e4449fe1d3d6a1d5fda6e2ce67962b1f02ddf0747649801d06ee6d64a`。原始大产物留在服务器：[`memrsi-penguin/artifacts/2026-12-11-memorybench-locomo-v2/`](../../../memrsi-penguin/artifacts/2026-12-11-memorybench-locomo-v2/)。
 
 | 已完成项 | 观察值 | 解释边界 |
